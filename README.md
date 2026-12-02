@@ -1,7 +1,7 @@
 # Ex.No.6 AI-Assisted Programming and Debugging
 
-# Date:
-# Register no.
+# Date:2/12/2026
+# Register no.212224060158
 # Aim: Write and implement Python code that integrates with multiple AI tools to automate the task of interacting with APIs, comparing outputs, and generating actionable insights with Multiple AI Tools
 
 #AI Tools Required:
@@ -86,7 +86,29 @@ This project aims to develop a Student Performance Analysis System and use multi
 ## **6. Python Code**
 
 ```
-# Student Performance Analysismarks = []for i in range(3):    mark = int(input("Enter subject mark: "))    if mark < 0 or mark > 100:        print("Invalid mark")        exit()    marks.append(mark)total = sum(marks)average = total / 3print("Total Marks:", total)print("Average:", average)if all(mark >= 35 for mark in marks):    print("Result: PASS")else:    print("Result: FAIL")
+# Student Performance Analysis
+
+marks = []
+
+for i in range(3):
+    mark = int(input("Enter subject mark: "))
+
+    if mark < 0 or mark > 100:
+        print("Invalid mark")
+        exit()
+
+    marks.append(mark)
+
+total = sum(marks)
+average = total / 3
+
+print("Total Marks:", total)
+print("Average:", average)
+
+if all(mark >= 35 for mark in marks):
+    print("Result: PASS")
+else:
+    print("Result: FAIL")
 ```
 
 ### **Python Output**
